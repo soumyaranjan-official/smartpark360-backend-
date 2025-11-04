@@ -1,0 +1,23 @@
+Tech Stack (smartpark360-backend):
+
+Spring Boot 3
+
+Spring Web (REST APIs)
+
+Spring Data JPA
+
+MySQL
+
+Spring Security + JWT (Authentication)
+
+Lombok
+
+ModelMapper
+
+Maven (Build Tool)
+
+Docker (Containerization)
+
+Swagger / Springdoc OpenAPI (API Documentation)
+
+Spring Scheduler (IoT Simulation)
